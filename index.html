@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phạm Gia Khánh – Giới thiệu bản thân</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;line-height:1.6;background:#eef3f8;color:#1b2733}
+header{background:#1f4e79;color:#fff;text-align:center;padding:24px 16px}
+header img{width:140px;max-width:40%;border-radius:50%;border:4px solid #fff}
+main{max-width:800px;margin:auto;padding:16px;display:grid;gap:16px}
+section{background:#fff;border-radius:10px;padding:16px 20px}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #c5d3e0;padding:8px;text-align:left}
+th{background:#dbe8f4}
+input,textarea,button{width:100%;padding:10px;margin:4px 0 12px;font:inherit}
+button{background:#1f4e79;color:#fff;border:0;border-radius:6px;cursor:pointer}
+@media(max-width:500px){main{padding:8px}th,td{padding:5px;font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+  <img src="avatar.svg" alt="Ảnh đại diện của Phạm Gia Khánh">
+  <h1>Phạm Gia Khánh</h1>
+  <p>Sinh viên Công nghệ thông tin – lớp CNTT2</p>
+</header>
+<main>
+<section>
+  <h2>Giới thiệu</h2>
+  <p>Xin chào! Mình là Khánh, sinh viên ngành Công nghệ thông tin tại Trường Đại học Giao thông Vận tải.</p>
+</section>
+<section>
+  <h2>Nội dung đang học</h2>
+  <ul><li>Lệnh mạng cơ bản</li><li>Hoạt động của Web: DNS, HTTP/HTTPS</li><li>Mô phỏng mạng LAN với Cisco Packet Tracer</li><li>Xây dựng trang web bằng HTML và CSS</li></ul>
+</section>
+<section>
+  <h2>Thông tin</h2>
+  <table>
+    <tr><th>Họ tên</th><td>Phạm Gia Khánh</td></tr>
+    <tr><th>Ngành</th><td>Công nghệ thông tin</td></tr>
+    <tr><th>Lớp</th><td>CNTT2</td></tr>
+    <tr><th>Trường</th><td>Đại học Giao thông Vận tải</td></tr>
+  </table>
+</section>
+<section>
+  <h2>Liên kết</h2>
+  <p><a href="https://utc.edu.vn">Trang web Trường Đại học Giao thông Vận tải</a></p>
+</section>
+<section>
+  <h2>Liên hệ</h2>
+  <form id="f">
+    <label>Họ tên <input name="ten" required></label>
+    <label>Email <input type="email" name="email" required></label>
+    <label>Nội dung <textarea name="noidung" rows="4" required></textarea></label>
+    <button>Gửi</button>
+    <p id="kq" role="status"></p>
+  </form>
+</section>
+</main>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  document.getElementById('kq').textContent='Biểu mẫu minh họa: thông tin hợp lệ nhưng chưa được gửi đi.';
+  this.reset();
+});
+</script>
+</body>
+</html>
